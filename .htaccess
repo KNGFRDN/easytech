@@ -1,0 +1,11 @@
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^services/?$ services.html [L]
+RewriteRule ^work/?$ work.html [L]
+RewriteRule ^pricing/?$ pricing.html [L]
+RewriteRule ^about/?$ about.html [L]
+RewriteRule ^contact/?$ contact.html [L]
+</IfModule>
